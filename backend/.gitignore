@@ -1,0 +1,95 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log
+.pnpm-store/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+.env
+.env.*.local
+.env.local
+.node_repl_history
+
+# Logs
+logs/
+*.log
+log/
+
+# Build / output folders
+dist/
+build/
+out/
+.tmp/
+.temp/
+
+# Test coverage
+coverage/
+nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Frameworks / tools
+.next/
+.vercel/
+.serverless/
+.esbuild/
+.vite/
+.parcel-cache/
+.cache/
+
+# Yarn v2/berry
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/patches
+!.yarn/sdks
+!.yarn/versions
+
+# IDEs / editors
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.fleet/
+.idea/
+.nova/
+.phpunit.cache/
+.vscode/
+.zed/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tgz
+*.zip
+*.tar.gz
+
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
